@@ -1,0 +1,24 @@
+# colcon build output
+build/
+install/
+log/
+
+# ROS bags and recordings (these go on the shared drive)
+*.bag
+*.db3
+*.mcap
+rosbag2_*/
+bags/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

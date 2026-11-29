@@ -1,0 +1,16 @@
+# Who is asked to review a pull request, by folder.
+# The last matching line wins.
+#
+# For now everything goes to the team lead. Once the subteams exist as GitHub
+# teams in the org, uncomment the lines below so reviews go to the right people.
+
+*               @tofiito
+
+# /perception/    @gamma-roboracer/perception
+# /localization/  @gamma-roboracer/localization
+# /maps/          @gamma-roboracer/localization
+# /planning/      @gamma-roboracer/planning
+# /control/       @gamma-roboracer/control
+# /integration/   @gamma-roboracer/integration
+# /hardware/      @gamma-roboracer/hardware
+# /labs/          @gamma-roboracer/reviewers
